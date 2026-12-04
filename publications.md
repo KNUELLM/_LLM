@@ -16,6 +16,8 @@
 
 https://link.springer.com/chapter/10.1007/978-3-032-29788-4_43
 
+https://drive.google.com/drive/folders/1qRyplVdSVgKKlUpK5PqWUOhC9tueJMCX?usp=drive_link
+
 ## LAK(Learning Analytics and Knowledge) 2026
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/1f75c650-cf85-44ac-8d7e-3fcf3c8133b2" />
 
