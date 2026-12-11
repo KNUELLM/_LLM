@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" role="img" aria-labelledby="t d">
+  <title id="t">KNUE LLM · Seminars</title>
+  <desc id="d">International symposium and research seminar · 2025 – 2026</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1633"/>
+      <stop offset="0.55" stop-color="#0E2350"/>
+      <stop offset="1" stop-color="#17366F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1000" cy="70" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.09"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.38" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="fadeMask"><rect width="1280" height="200" fill="url(#fade)"/></mask>
+    <clipPath id="round"><rect width="1280" height="200" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1280" height="200" fill="url(#bg)"/>
+    <rect width="1280" height="200" fill="url(#glow)"/>
+    <rect width="1280" height="200" fill="url(#dots)" mask="url(#fadeMask)"/>
+  </g>
+
+  <!-- attention motif -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M888 134 Q1034 -46 1179 134" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.2"/>
+    <path d="M981 134 Q1032 32 1083 134" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.1"/>
+    <path d="M1033 134 Q1106 -12 1179 134" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.3"/>
+    <path d="M888 134 Q986 -46 1083 134" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.1"/>
+    <path d="M1083 134 Q1131 38 1179 134" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="1.2"/>
+    <path d="M932 134 Q982 33 1033 134" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.1"/>
+    <path d="M932 134 Q1032 -46 1132 134" stroke="#7DD3FC" stroke-opacity="0.95" stroke-width="2.0"/>
+    <path d="M1033 134 Q1082 35 1132 134" stroke="#7DD3FC" stroke-opacity="0.6" stroke-width="1.6"/>
+    <path d="M1083 134 Q1108 85 1132 134" stroke="#7DD3FC" stroke-opacity="0.85" stroke-width="1.8"/>
+  </g>
+  <g>
+    <circle cx="888" cy="134" r="2.2" fill="#FFFFFF" fill-opacity="0.6"/>
+    <circle cx="932" cy="134" r="2.2" fill="#FFFFFF" fill-opacity="0.6"/>
+    <circle cx="981" cy="134" r="2.2" fill="#FFFFFF" fill-opacity="0.6"/>
+    <circle cx="1033" cy="134" r="2.2" fill="#FFFFFF" fill-opacity="0.6"/>
+    <circle cx="1083" cy="134" r="2.2" fill="#FFFFFF" fill-opacity="0.6"/>
+    <circle cx="1132" cy="134" r="2.2" fill="#7DD3FC" fill-opacity="1"/>
+    <circle cx="1179" cy="134" r="2.2" fill="#FFFFFF" fill-opacity="0.6"/>
+  </g>
+  <g>
+    <rect x="868" y="138" width="40" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.28"/>
+    <rect x="918" y="138" width="28" height="14" rx="7" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-opacity="0.55"/>
+    <rect x="956" y="138" width="50" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.28"/>
+    <rect x="1016" y="138" width="34" height="14" rx="7" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-opacity="0.55"/>
+    <rect x="1060" y="138" width="46" height="14" rx="7" fill="#7DD3FC" fill-opacity="0.28" stroke="#7DD3FC" stroke-opacity="0.55"/>
+    <rect x="1116" y="138" width="32" height="14" rx="7" fill="#7DD3FC"/>
+    <rect x="1158" y="138" width="42" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.28"/>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="80" y="50" font-size="15" font-weight="600" letter-spacing="2.6" fill="#8DB4FF">KNUE LLM</text>
+    <text x="77" y="108" font-size="56" font-weight="700" letter-spacing="-0.6" fill="#FFFFFF">Seminars</text>
+    <text x="80" y="142" font-size="20" fill="#BFD0F2">International symposium and research seminar · 2025 – 2026</text>
+  </g>
+  <rect x="80" y="160" width="44" height="4" rx="2" fill="#7DD3FC"/>
+</svg>
