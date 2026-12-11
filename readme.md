@@ -33,12 +33,12 @@ Led by **Prof. Jin Eun Yoo** (Principal Investigator) and supported by the **Nat
 
 | Date | Venue | Conference | Paper |
 | :--- | :--- | :--- | :--- |
-| Jul 2026 | [**IMPS**](publications.md#impsinternational-meeting-of-the-psychometric-society-2026) | International Meeting of the Psychometric Society | — |
-| Jun–Jul 2026 | [**AIED**](publications.md#aiedartificial-intelligence-in-education-2026) | Artificial Intelligence in Education | [Paper ↗](https://link.springer.com/chapter/10.1007/978-3-032-29788-4_43) |
-| Apr–May 2026 | [**LAK**](publications.md#laklearning-analytics-and-knowledge-2026) | Learning Analytics and Knowledge | [Paper ↗](https://dl.acm.org/doi/10.1145/3785022.3785122) |
-| Apr 2026 | [**AERA**](publications.md#aeraamerican-educational-research-association-2026-annual-meeting) | American Educational Research Association Annual Meeting | — |
-| Apr 2026 | [**NCME**](publications.md#ncmenational-council-on-measurement-in-education-2026-annual-meeting) | National Council on Measurement in Education Annual Meeting | — |
-| Sep 2025 | [**CECIIS**](publications.md#ceciiscentral-european-conference-on-information-and-intelligent-systems-2025) | Central European Conference on Information and Intelligent Systems | [Paper ↗](https://archive.ceciis.foi.hr/public/conferences/2025/Proceedings/S9/11.pdf) |
+| Jul 2026 | [**IMPS**](publications.md#imps-2026) | International Meeting of the Psychometric Society | — |
+| Jun–Jul 2026 | [**AIED**](publications.md#aied-2026) | Artificial Intelligence in Education | [Paper ↗](https://link.springer.com/chapter/10.1007/978-3-032-29788-4_43) |
+| Apr–May 2026 | [**LAK**](publications.md#lak-2026) | Learning Analytics and Knowledge | [Paper ↗](https://dl.acm.org/doi/10.1145/3785022.3785122) |
+| Apr 2026 | [**AERA**](publications.md#aera-2026) | American Educational Research Association Annual Meeting | — |
+| Apr 2026 | [**NCME**](publications.md#ncme-2026) | National Council on Measurement in Education Annual Meeting | — |
+| Sep 2025 | [**CECIIS**](publications.md#ceciis-2025) | Central European Conference on Information and Intelligent Systems | [Paper ↗](https://archive.ceciis.foi.hr/public/conferences/2025/Proceedings/S9/11.pdf) |
 
 Each venue links to its abstracts, posters and program pages in [**Publications →**](publications.md)
 
