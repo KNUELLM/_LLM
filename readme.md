@@ -19,7 +19,7 @@ Led by **Prof. Jin Eun Yoo** (Principal Investigator) and supported by the **Nat
 
 > A Unified Framework for Modeling and Evaluating Human-Uncertainty-Aware Language Models in Context-Dependent Decision-Making
 
-**2026 – 2031** &nbsp;|&nbsp; NRF · Ministry of Science and ICT &nbsp;|&nbsp; KRW 300 million; RS-2026-25587517
+**2026 – 2031** &nbsp;|&nbsp; NRF · Ministry of Science and ICT &nbsp;|&nbsp; KRW 300 million &nbsp;|&nbsp; RS-2026-25587517
 
 ### 02 · Teacher Discourse & Expertise Modeling
 
